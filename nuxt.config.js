@@ -67,6 +67,11 @@ export default defineNuxtConfig ({
       })
     }
   },
+  vite: {
+    ssr: {
+      noExternal: ['unctx']
+    }
+  },
   nitro: {
     prerender: {
       crawlLinks: false,
