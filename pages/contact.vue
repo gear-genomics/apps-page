@@ -17,7 +17,7 @@
     <v-card-actions>
       <v-btn
         text
-        href="https://www.embl.org/groups/genomics/contact-gear-genomics/"
+        href="https://www.embl.org/groups/genomics/contact/"
       >
         <v-icon left>far fa-envelope</v-icon>Email us
       </v-btn>

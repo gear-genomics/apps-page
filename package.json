@@ -4,6 +4,7 @@
   "description": "Main page of GEAR, the genome analysis server.",
   "author": "Markus Hsi-Yang Fritz, Tobias Rausch",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "nuxi dev",
     "build": "nuxi build",
